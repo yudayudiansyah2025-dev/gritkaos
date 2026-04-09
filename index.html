@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRIT. ARCHIVE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Playfair+Display:ital,wght@1,900&display=swap');
+
+        body {
+            background-color: #0a0a0a;
+            color: #e5e5e5;
+            font-family: 'Space Mono', monospace;
+            cursor: crosshair; /* Kursornya jadi tanda plus, unik! */
+        }
+
+        .brutalist-border {
+            border: 2px solid #e5e5e5;
+            transition: all 0.2s ease;
+        }
+
+        .brutalist-border:hover {
+            background-color: #ff4d00; /* Warna Orange Neon */
+            color: black;
+            transform: translate(-4px, -4px);
+            box-shadow: 8px 8px 0px #e5e5e5;
+        }
+
+        .glitch-text {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+
+        /* Animasi Tombol Bergerak Unik */
+        @keyframes vibrate {
+            0% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(-2px, -2px); }
+            60% { transform: translate(2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+            100% { transform: translate(0); }
+        }
+
+        .btn-vibrate:hover {
+            animation: vibrate 0.3s linear infinite;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-10">
+
+    <!-- HEADER ASIMETRIS -->
+    <header class="flex flex-col md:flex-row justify-between items-start mb-20">
+        <div class="text-6xl md:text-9xl font-black glitch-text tracking-tighter mb-6 md:mb-0">
+            GRIT<span class="text-orange-600">.</span>
+        </div>
+        <div class="text-right">
+            <p class="text-[10px] uppercase tracking-[0.3em] mb-4">Established 2026 / West Java</p>
+            <nav class="flex flex-col gap-2 items-end">
+                <a href="https://shopee.co.id/Dinuy2007" 
+   target="_blank" 
+   class="brutalist-border px-4 py-1 text-sm font-bold btn-vibrate italic">
+   SHOP ON SHOPEE
+</a>
+                <a href="#" class="text-xs hover:line-through">INSTAGRAM</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT (GRID ACAK) -->
+    <main class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+        
+        <!-- Kolom Kiri: Deskripsi Singkat -->
+        <div class="md:col-span-4 order-2 md:order-1">
+            <div class="border-l-2 border-orange-600 pl-6 py-10">
+                <h2 class="text-2xl font-bold mb-4 italic">Bukan Cuma Kaos.</h2>
+                <p class="text-sm leading-relaxed text-gray-400">
+                    Kita jahit sendiri, kita desain sendiri. <br>
+                    Untuk lo yang benci wacana dan cuma percaya sama <span class="text-white underline">kerja keras</span>.
+                </p>
+            </div>
+        </div>
+
+        <!-- Kolom Tengah: Gambar Produk Utama -->
+        <div class="md:col-span-4 order-1 md:order-2">
+            <div class="relative group">
+                <div class="absolute -inset-2 bg-orange-600 opacity-20 blur-xl group-hover:opacity-50 transition"></div>
+                <!-- Masukkan link gambar kaos lo di sini -->
+                <img src="grit2.png" class="relative grayscale hover:grayscale-0 transition duration-700 w-full brutalist-border">
+                <div class="absolute bottom-4 left-4 bg-black p-2 text-[10px] font-bold">ESSENTIAL BLACK / RP 75.000K</div>
+            </div>
+        </div>
+
+        <!-- Kolom Kanan: Detail & CTA -->
+        <div class="md:col-span-4 order-3 flex flex-col gap-10">
+            <div class="brutalist-border p-6">
+                <p class="text-xs mb-4 text-gray-500">// SPECS:</p>
+                <ul class="text-[10px] space-y-2 uppercase tracking-widest">
+                    <li>- Heavy Cotton 24s</li>
+                    <li>- Discharge / Plastisol Ink</li>
+                    <li>- Tailored by GRIT Studio</li>
+                </ul>
+            </div>
+            
+            <!-- Tombol Bergerak yang Beda -->
+            <!-- Tombol GET IT NOW yang langsung ke WA -->
+<a href="https://wa.me/6287778408323?text=Halo%20Admin%20GRIT.%20Saya%20mau%20order%20kaos%20Essential%20Black%20nya." 
+   target="_blank" 
+   class="bg-white text-black text-center py-6 font-black text-2xl hover:bg-orange-600 hover:text-white transition-all btn-vibrate shadow-[8px_8px_0px_#444]">
+    GET IT NOW
+</a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER BERJALAN -->
+    <footer class="mt-32 border-t border-gray-800 pt-10 overflow-hidden whitespace-nowrap">
+        <div class="inline-block animate-marquee uppercase text-[10px] tracking-[0.5em] text-gray-600">
+            NO PLAN B JUST GRIT — NO PLAN B JUST GRIT — NO PLAN B JUST GRIT — NO PLAN B JUST GRIT — NO PLAN B JUST GRIT —
+        </div>
+    </footer>
+
+</body>
+</html>
